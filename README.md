@@ -20,7 +20,7 @@ Every file from `D:\ECS174\Final_Project` is included. Experiment 9 was given a 
 
 ## Experiment 9 status
 
-The Experiment 9 notebook defines a U-Net generator with an ImageNet-pretrained ResNeXt-50 encoder and a conditional discriminator. Training combines adversarial, L1 pixel, VGG-19 perceptual, and edge losses. It initializes from Experiment 7 checkpoints. Its saved session shows three epochs of a planned five-epoch run, then an interruption; saved dataset-loading errors prevent the later test cell from reporting MAE, MSE, or PSNR.
+The Experiment 9 notebook defines a U-Net generator with an ImageNet-pretrained ResNeXt-50 encoder and a conditional discriminator. Training combines adversarial, L1 pixel, VGG-19 perceptual, and edge losses. It initializes from Experiment 7 checkpoints because Experiment 7 included VGG-19, while Experiment 8 did not. Its saved session shows three epochs of a planned five-epoch run, then an interruption; saved dataset-loading errors prevent the later test cell from reporting MAE, MSE, or PSNR.
 
 The source notebook's large displayed comparison was byte-identical to the Experiment 7 figure. In this published copy, that stale output was removed and its plot title corrected to Experiment 9. The portfolio uses separately recorded Experiment 9 comparison images for three pages. Do not treat the removed figure or the incomplete notebook test cell as Experiment 9 evaluation evidence.
 
