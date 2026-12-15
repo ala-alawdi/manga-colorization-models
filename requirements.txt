@@ -1,0 +1,7 @@
+datasets
+matplotlib
+Pillow
+torch
+torchvision
+tqdm
+
