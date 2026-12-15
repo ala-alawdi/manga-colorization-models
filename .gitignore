@@ -1,0 +1,15 @@
+# Data and model artifacts
+*.pth
+*.pt
+*.ckpt
+*.zip
+data/
+datasets/
+MangaDataset/
+
+# Local Python and notebook state
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
