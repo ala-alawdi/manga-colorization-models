@@ -1,6 +1,6 @@
 # Manga Colorization Models
 
-Code and notebooks from an ECS 174 team final project on grayscale-to-color manga translation. The experiments include U-Net baselines, conditional GAN training, and later ResNeXt-50 encoder runs. The [portfolio case study](https://ala-alawdi-portfolio.huedagate7.chatgpt.site/project?id=manga-colorization) lets visitors browse saved page outputs by model.
+Code and notebooks for grayscale-to-color manga translation. The experiments include U-Net baselines, conditional GAN training, and later ResNeXt-50 encoder runs. The [portfolio case study](https://ala-alawdi-portfolio.huedagate7.chatgpt.site/project?id=manga-colorization) lets visitors browse saved page outputs by model.
 
 ## Files
 
@@ -16,7 +16,7 @@ Code and notebooks from an ECS 174 team final project on grayscale-to-color mang
 | `interference.ipynb` | Additional project notebook, named as in the source folder |
 | `dataset_loader.py`, `dataset_loader1.py`, `1.py` | Supporting Python files from the source folder |
 
-Every file from `D:\ECS174\Final_Project` is included. Experiment 9 was given a descriptive filename for publication. The source folder was not changed.
+Every file from the original project folder is included. Experiment 9 was given a descriptive filename for publication.
 
 ## Experiment 9 status
 
